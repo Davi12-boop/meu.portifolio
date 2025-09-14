@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(32, 24, 24);
+  color: white;
+  font-family: Arial;
+  line-height: 120%;
+}
+
+.light {
+  background-color: #eee;
+  color: rgb(32, 24, 24);
+}
+
+header {
+  background-color: black;
+  padding: 30px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.light header {
+  background-color: #ddd;
+}
+
+section {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  border-bottom: 2px solid black;
+}
+
+ul,
+ol {
+  margin-left: 20px;
+}
+
+a {
+  color: rgb(170, 183, 188);
+  text-decoration: none;
+  transition: color 0.2s linear;
+}
+
+a:hover {
+  color: lightblue;
+}
+
+.light a:hover {
+  color: #555;
+}
+
+button {
+  padding: 5px 15px;
+  border-radius: 1000px;
+  border: none;
+  margin: 20px;
+  background-color: #eee;
+  transition: background-color 0.2s linear;
+  cursor: pointer;
+}
+
+.light button {
+  background-color: #aaa;
+  color: white;
+}
+
+button:hover {
+  background-color: #bbb;
+}
+
+.light button:hover {
+  background-color: #777;
+}
+
+footer {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  align-items: center;
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+  width: 445px;
+  height: 250px;
+}
+
+.funcao {
+  font-size: 26px;
+}
+
+.habilidades {
+  display: flex;
+  gap: 40px;
+}
+
+.habilidade {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  width: 250px;
+  height: 90px;
+  justify-content: flex-end;
+  margin: 10px;
+  padding-top: 100px;
+}
+
+.habilidade2 {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  width: 250px;
+  height: 90px;
+  justify-content: flex-end;
+  margin: 10px;
+  padding-bottom: 10px;
+}
+
+.projetos {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.projeto {
+  display: flex;
+  align-items: left;
+  gap: 20px;
+  flex-direction: column;
+  flex-wrap: wrap;
+  margin: 10px;
+}
+
+.informacoes {
+  display: none;
+}
+
+.informacoes.visivel {
+  display: block;
+}
